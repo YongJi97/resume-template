@@ -6,7 +6,7 @@ import SectionHeading from './SectionHeading';
 const ContactSection: FC = memo(() => {
   return (
     <section className="mx-auto max-w-5xl scroll-mt-20 px-4 py-24 sm:px-6" id={SectionId.Contact}>
-      <SectionHeading eyebrow="05 — Contact" title="Let's build something" />
+      <SectionHeading eyebrow="06 — Contact" title="Let's build something" />
       <div className="rounded-3xl border border-white/5 bg-gradient-to-br from-zinc-900/60 to-zinc-900/20 p-8 sm:p-12">
         <p className="max-w-xl text-base leading-relaxed text-zinc-400">
           I'm always open to interesting problems, new opportunities, and good conversations. The fastest way to reach

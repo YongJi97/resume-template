@@ -5,6 +5,7 @@ import AboutSection from '../components/site/AboutSection';
 import ContactSection from '../components/site/ContactSection';
 import EducationSection from '../components/site/EducationSection';
 import ExperienceSection from '../components/site/ExperienceSection';
+import GallerySection from '../components/site/GallerySection';
 import HeroSection from '../components/site/HeroSection';
 import Navbar from '../components/site/Navbar';
 import SiteFooter from '../components/site/SiteFooter';
@@ -22,6 +23,7 @@ const Home: FC = memo(() => {
           <SkillsSection />
           <ExperienceSection />
           <EducationSection />
+          <GallerySection />
           <ContactSection />
         </main>
         <SiteFooter />

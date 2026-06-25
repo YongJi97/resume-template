@@ -34,6 +34,12 @@ export interface EducationItem {
   location: string;
 }
 
+export interface GalleryItem {
+  src: string;
+  caption: string;
+  description: string;
+}
+
 export interface ContactLink {
   label: string;
   value: string;
@@ -52,6 +58,7 @@ export const SectionId = {
   Skills: 'skills',
   Experience: 'experience',
   Education: 'education',
+  Gallery: 'gallery',
   Contact: 'contact',
 } as const;
 
@@ -67,6 +74,7 @@ export const navItems: NavItem[] = [
   {href: `#${SectionId.Skills}`, label: 'Skills'},
   {href: `#${SectionId.Experience}`, label: 'Experience'},
   {href: `#${SectionId.Education}`, label: 'Education'},
+  {href: `#${SectionId.Gallery}`, label: 'Off the Clock'},
   {href: `#${SectionId.Contact}`, label: 'Contact'},
 ];
 
@@ -167,6 +175,34 @@ export const experience: ExperienceItem[] = [
       'Created automation (Robot Framework) in a custom CI pipeline; built and maintained test suites that cut manual toil for the QA team.',
     ],
   },
+  {
+    company: 'Code Nation',
+    role: 'Coding Instructor (Lead)',
+    location: 'New York, NY',
+    period: 'Jun 2017 – Aug 2017',
+    highlights: ['Served as instructor lead, teaching kids from introductory to advanced JavaScript.'],
+  },
+  {
+    company: 'Hudson Guild',
+    role: 'Coding Instructor',
+    location: 'New York, NY',
+    period: 'Jun 2016 – Aug 2016',
+    highlights: ['Taught a class on introductory HTML, CSS, and JavaScript.'],
+  },
+  {
+    company: 'American Express',
+    role: 'Software Developer Intern',
+    location: 'New York, NY',
+    period: 'Jun 2015 – Aug 2015',
+    highlights: ['Worked on the disputes team, improving end-to-end testing using Angular.'],
+  },
+  {
+    company: 'Thrillist',
+    role: 'Software Developer Intern',
+    location: 'New York, NY',
+    period: 'Jun 2014 – Aug 2014',
+    highlights: ["Worked with the design team to improve the company's contact page."],
+  },
 ];
 
 export const education: EducationItem[] = [
@@ -177,9 +213,26 @@ export const education: EducationItem[] = [
   },
 ];
 
+export const gallery: GalleryItem[] = [
+  {
+    src: '/assets/gallery/snowboarding.png',
+    caption: 'Snowboarding',
+    description: 'Chasing fresh runs in the mountains every winter.',
+  },
+  {
+    src: '/assets/gallery/motorcycle.png',
+    caption: 'Riding my Grom',
+    description: 'Coastal cruises on the Honda Grom when the weather is right.',
+  },
+  {
+    src: '/assets/gallery/fishing.png',
+    caption: 'Surf fishing',
+    description: 'Long days on the beach, reeling in whatever bites.',
+  },
+];
+
 export const contactLinks: ContactLink[] = [
   {label: 'Email', value: 'yongjichen97@gmail.com', href: 'mailto:yongjichen97@gmail.com'},
-  {label: 'Phone', value: '(347) 463-4799', href: 'tel:+13474634799'},
   {label: 'LinkedIn', value: 'linkedin.com/in/yongjichen', href: 'https://www.linkedin.com/in/yongjichen/'},
 ];
 
