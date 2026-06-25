@@ -1,35 +1,34 @@
-import dynamic from 'next/dynamic';
 import {FC, memo} from 'react';
 
 import Page from '../components/Layout/Page';
-import About from '../components/Sections/About';
-import Contact from '../components/Sections/Contact';
-import Footer from '../components/Sections/Footer';
-import Hero from '../components/Sections/Hero';
-//import Portfolio from '../components/Sections/Portfolio';
-import Resume from '../components/Sections/Resume';
-//import Testimonials from '../components/Sections/Testimonials';
-import {homePageMeta} from '../data/data';
-
-// eslint-disable-next-line react-memo/require-memo
-const Header = dynamic(() => import('../components/Sections/Header'), {ssr: false});
+import AboutSection from '../components/site/AboutSection';
+import ContactSection from '../components/site/ContactSection';
+import EducationSection from '../components/site/EducationSection';
+import ExperienceSection from '../components/site/ExperienceSection';
+import HeroSection from '../components/site/HeroSection';
+import Navbar from '../components/site/Navbar';
+import SiteFooter from '../components/site/SiteFooter';
+import SkillsSection from '../components/site/SkillsSection';
+import {siteMeta} from '../siteData';
 
 const Home: FC = memo(() => {
-  const {title, description} = homePageMeta;
   return (
-    <Page description={description} title={title}>
-      <Header />
-      <Hero />
-      <About />
-      <Resume />
-      {
-        //<Portfolio />
-        //<Testimonials />
-      }
-      <Contact />
-      <Footer />
+    <Page description={siteMeta.description} title={siteMeta.title}>
+      <div className="min-h-screen bg-zinc-950 text-zinc-100 selection:bg-cyan-400/30">
+        <Navbar />
+        <main>
+          <HeroSection />
+          <AboutSection />
+          <SkillsSection />
+          <ExperienceSection />
+          <EducationSection />
+          <ContactSection />
+        </main>
+        <SiteFooter />
+      </div>
     </Page>
   );
 });
 
+Home.displayName = 'Home';
 export default Home;
